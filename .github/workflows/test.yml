@@ -16,5 +16,4 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python train.py
       - run: |
-        python -c "import joblib; from main import extract_features; m = joblib.load('model.joblib'); f, r = extract_features('Maithilli', 'Rugved'); print('ratio:', r, 'score:', m.predict([f])[0])"
- 
+          python -c "import joblib; from main import extract_features; m = joblib.load('model.joblib'); f, r = extract_features('Maithilli', 'Rugved'); print('ratio:', r, 'score:', m.predict([f])[0])"
